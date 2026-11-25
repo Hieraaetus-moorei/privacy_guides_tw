@@ -324,6 +324,9 @@ _# F-Droid 是開源 Google Play 替代品，詳情請見[這篇](./deGoogle-app
 連 Piped 都採相同 API，Android 玩家值得一試  
 
 缺點：  
+* 不支援 Odysee  
+    開發者意識形態所致，多次拒絕納入 Odysee  
+    想擺脫 Youtube可改用[社群分支](https://github.com/wizdom13/WizeStream) [WizeStream](https://wizestream.org/)  
 * 仰賴 Youtube (除非你拿來看 Peertube 或其他平台)  
     NewPipe 本質是隱私前端，所以仍需有後端服務  
     因無代理伺服器，你的 IP 會被 Youtube 看到  
@@ -479,7 +482,7 @@ _# 手機可直接用 NewPipe、Yattee_
         看你追的創作者在哪，就選那個平台  
     * 線上訪問 → [Invidious](https://invidious.io/) / [Piped](https://piped.video/)  
         瀏覽器用 [Brave](https://brave.com/zh-tw/download/)，或 [Firefox](https://www.firefox.com) 系列 + [uBlock Origin](https://ublockorigin.com/) 也行  
-    * Android 用戶 → [NewPipe](https://newpipe.net/)  
+    * Android 用戶 → [NewPipe](https://newpipe.net/) 或 [WizeStream](https://wizestream.org/)  
         有技術能力者可選 [Youtube ReVanced](https://vanced.to/)  
     * 想要電腦應用程式 → [FreeTube](https://freetubeapp.io/)  
     * iOS 用戶 → [Yattee](https://github.com/yattee/yattee) / [YTLitePlus](https://ytliteplus.github.io/)  
