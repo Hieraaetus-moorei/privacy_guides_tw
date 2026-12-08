@@ -87,6 +87,13 @@ _# Google 大概濫用個資慣了，覺得軟體開發不能少這環_
 退一萬步說，Android 已內建 [Google Play Protect 服務](https://developers.google.com/android/play-protect)  
 本來就會掃描應用程式，根本不必額外管制  
 個資和錢一把抓，吃相極其難看  
+2026 年底 Google [公告](https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/)，2027 年三月開始**公布開發者地址、電話**  
+不提供相關資訊者，Google Play 將會停止更新、移除該開發者 app  
+而且不接受公共收件郵寄地址，**就是要公開你家門牌**  
+_# 起因是歐盟、英國法令規定，但法規碰巧正中 Google 下懷  
+蘋果僅依法在歐盟、英國等地顯示開發者資訊，也接受公共郵寄地址  
+Google 卻選擇拒絕隱私保障、全球公開個資，部分原因是自私考量_  
+
 
 鑑於此般惡劣行徑，只換掉 Google Play 還便宜他們了  
 
